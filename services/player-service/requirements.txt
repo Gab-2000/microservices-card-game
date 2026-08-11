@@ -1,0 +1,10 @@
+Flask
+SQLAlchemy
+psycopg2-binary
+Flask-Migrate
+pycountry
+requests
+PyJWT
+cryptography
+urllib3>=2.6.0
+werkzeug>=3.1.4

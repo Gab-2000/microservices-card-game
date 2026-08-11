@@ -1,0 +1,29 @@
+# Node / Python
+node_modules/
+__pycache__/
+venv/
+
+# Env files
+.env
+.env.local
+.env.*
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Secrets
+secrets/
+*.pem
+*.key
+
+# Test files
+test-integration.js
+test-auth-player.js
+test-auth-matchmaking.js
+test-auth-engine.js
